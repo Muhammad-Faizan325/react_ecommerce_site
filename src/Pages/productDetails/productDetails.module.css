@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+.container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+  display: flex;
+  /* border: 1px solid green; */
+}
+
+.imgContainer {
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px,
+    rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+  flex: 1;
+}
+
+.imgContainer img {
+  width: 100%;
+}
+
+.detailContainer {
+  margin-top: 50px;
+  padding: 20px;
+  /* border: 1px solid red; */
+  flex: 1;
+}
+
+.pHeading {
+  font-family: "Montserrat", sans-serif;
+  font-size: 25px;
+}
+
+.desc {
+  margin: 20px 0px;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+}
+
+.category {
+  margin: 20px 0px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+.pricing {
+  margin: 20px 0px;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.pricing .price {
+  text-decoration: line-through;
+  color: #8d9398;
+}
+
+.rating {
+  margin: 20px 0px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+.starFull {
+  color: #f8c118;
+}
+
+.starEmpty {
+  color: #c0c0c0;
+}
+
+.buyButton {
+  padding: 10px 15px;
+  background: #bf964a;
+  color: white;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buyButton:hover {
+  background: #a88139;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,178 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+.heading {
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+  margin: 20px 0px;
+}
+
+.categoryCard {
+  padding: 10px;
+}
+
+.cateName {
+  padding-bottom: 5px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #1a1a1a;
+  transition: 0.3s ease;
+  display: inline-block;
+  position: relative;
+}
+
+.cateName:after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #bf964a;
+  transform-origin: bottom right;
+  transition: transform 0.3s ease-out;
+}
+
+.cateName:hover:after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  margin-top: 30px;
+}
+
+.container .sidebar {
+  /* border: 1px solid red; */
+  padding: 20px;
+  width: 350px;
+}
+
+.container .sidebar .arrowIcon {
+  rotate: 90deg;
+  transition: transform 0.3s ease-out;
+}
+
+.cateName:hover .arrowIcon {
+  color: #bf964a;
+}
+
+.productsContainer {
+  /* border: 1px solid green; */
+  margin: 0px auto;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(3, auto);
+  /* row-gap: 50px; */
+  gap: 30px;
+  padding: 20px;
+}
+
+.productContent {
+  font-family: "Poppins", sans-serif;
+  padding: 5px 20px;
+}
+
+.productCard {
+  /* border: 1px solid red; */
+  padding: 10px 0px;
+  border-radius: 8px;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 450px;
+  transition: 0.2s ease-in-out;
+}
+
+.productCard img {
+  border-radius: 8px;
+  width: 100%;
+}
+
+.productCard .title {
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #1a1a1a;
+  transition: 0.3s ease;
+}
+
+.productCard .title:hover {
+  color: #bf964a;
+}
+
+.productCard .category {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.pricing {
+  display: flex;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.pricing .price {
+  text-decoration: line-through;
+  color: #8d9398;
+}
+
+.productCard:hover {
+  box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px,
+    rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+  cursor: pointer;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0px;
+  gap: 10px;
+}
+
+.pagination button {
+  padding: 8px 12px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.pagination button:hover {
+  background: #bf964a;
+  color: white;
+}
+
+.activePage {
+  background: #bf964a !important;
+  color: white;
+}
+
+@media only screen and (max-width: 600px) {
+  .productsContainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, auto);
+  }
+
+  /* .container .sidebar {
+    display: none;
+  } */
+
+  .container {
+    flex-direction: column;
+  }
+}
+
+@media only screen and (max-width: 390px) {
+  .productsContainer {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(3, auto);
+  }
+}
